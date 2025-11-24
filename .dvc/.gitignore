@@ -1,3 +1,8 @@
-/config.local
-/tmp
-/cache
+venv/
+__pycache__/
+*.pyc
+.dvc/
+data/*.csv
+models/
+metrics/
+reports/
